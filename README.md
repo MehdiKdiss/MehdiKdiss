@@ -35,7 +35,7 @@
 name        : Mehdi Kdiss
 role        : Biomedical Engineering Student
 university  : INTeK · Université de Jendouba
-location    : Le Kef, Tunisia
+location    : Medenine , Tunisia
 interests   :
   - Medical AI & Diagnostics
   - Medical Imaging Systems
